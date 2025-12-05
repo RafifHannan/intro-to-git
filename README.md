@@ -1,2 +1,2 @@
-# intro-to-git
+# intro-to-github
 introduction to github, for personal learning
